@@ -65,9 +65,19 @@ import {
   SiTailwindcss,
   SiTypescript,
   SiX,
+  SiPrisma,
+  SiDocker,
+  SiPostgresql,
+  SiRedis,
+  SiGit,
 } from "react-icons/si";
 
 export const Icons = {
+  prisma: SiPrisma,
+  docker: SiDocker,
+  postgresql: SiPostgresql,
+  redis: SiRedis,
+  git: SiGit,
   contact: Phone,
   gitRepoIcon: BookMarked,
   gitOrgBuilding: Building,

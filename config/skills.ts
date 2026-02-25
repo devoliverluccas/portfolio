@@ -9,152 +9,74 @@ export interface skillsInterface {
 
 export const skillsUnsorted: skillsInterface[] = [
   {
+    name: "Node.js",
+    description:
+      "Construção de APIs robustas e escaláveis no lado do servidor, com foco em performance.",
+    rating: 5,
+    icon: Icons.nodejs,
+  },
+  {
+    name: "Typescript",
+    description:
+      "Desenvolvimento com tipagem estática para código mais resiliente e de fácil manutenção.",
+    rating: 5,
+    icon: Icons.typescript,
+  },
+  {
+    name: "Prisma",
+    description:
+      "Modelagem de dados e ORM para bancos de dados relacionais com foco em produtividade.",
+    rating: 5,
+    icon: Icons.prisma,
+  },
+  {
+    name: "Docker",
+    description:
+      "Containerização de aplicações para facilitar o deploy e garantir consistência entre ambientes.",
+    rating: 4,
+    icon: Icons.docker,
+  },
+  {
     name: "Next.js",
     description:
-      "Effortlessly build dynamic apps with routing, layouts, loading UI, and API routes.",
+      "Desenvolvimento de aplicações web modernas com SSR, SSG e rotas de API integradas.",
     rating: 5,
     icon: Icons.nextjs,
   },
   {
     name: "React",
     description:
-      "Craft interactive user interfaces using components, state, props, and virtual DOM.",
+      "Criação de interfaces de usuário dinâmicas e componentes reutilizáveis.",
     rating: 5,
     icon: Icons.react,
   },
   {
-    name: "GraphQL",
+    name: "PostgreSQL",
     description:
-      "Fetch data precisely with a powerful query language for APIs and runtime execution.",
+      "Gerenciamento e otimização de bancos de dados relacionais para aplicações de alta carga.",
     rating: 4,
-    icon: Icons.graphql,
+    icon: Icons.postgresql,
   },
   {
-    name: "Nest.js",
+    name: "Redis",
     description:
-      "Create scalable and modular applications with a progressive Node.js framework.",
+      "Uso de cache e mensageria para otimizar a performance e escalabilidade do backend.",
     rating: 4,
-    icon: Icons.nestjs,
+    icon: Icons.redis,
   },
-  {
-    name: "express.js",
-    description:
-      "Build web applications and APIs quickly using a fast, unopinionated Node.js framework.",
-    rating: 5,
-    icon: Icons.express,
-  },
-  {
-    name: "Node.js",
-    description:
-      "Run JavaScript on the server side, enabling dynamic and responsive applications.",
-    rating: 5,
-    icon: Icons.nodejs,
-  },
-  {
-    name: "MongoDB",
-    description:
-      "Store and retrieve data seamlessly with a flexible and scalable NoSQL database.",
-    rating: 5,
-    icon: Icons.mongodb,
-  },
-  {
-    name: "Typescript",
-    description:
-      "Enhance JavaScript with static types, making code more understandable and reliable.",
-    rating: 5,
-    icon: Icons.typescript,
-  },
-  {
-    name: "Javascript",
-    description:
-      "Create interactive and dynamic web experiences with the versatile scripting language.",
-    rating: 5,
-    icon: Icons.javascript,
-  },
-  {
-    name: "HTML 5",
-    description:
-      "Structure web content beautifully with the latest version of HyperText Markup Language.",
-    rating: 4,
-    icon: Icons.html5,
-  },
-  {
-    name: "CSS 3",
-    description:
-      "Style web pages creatively with the latest iteration of Cascading Style Sheets.",
-    rating: 4,
-    icon: Icons.css3,
-  },
-  {
-    name: "React Native",
-    description:
-      "Develop cross-platform mobile apps using React for consistent and engaging experiences.",
-    rating: 4,
-    icon: Icons.react,
-  },
-  {
-    name: "Angular",
-    description:
-      "Build dynamic web apps with a TypeScript-based open-source framework by Google.",
-    rating: 3,
-    icon: Icons.angular,
-  },
-  {
-    name: "Redux",
-    description:
-      "Manage app state effectively using a predictable and centralized state container.",
-    rating: 4,
-    icon: Icons.redux,
-  },
-  {
-    name: "Socket.io",
-    description:
-      "Enable real-time, bidirectional communication between clients and servers effortlessly.",
-    rating: 3,
-    icon: Icons.socketio,
-  },
-  {
-    name: "Material UI",
-    description:
-      "Create stunning and responsive UIs with a popular React UI framework.",
-    rating: 4,
-    icon: Icons.mui,
-  },
-
   {
     name: "Tailwind CSS",
     description:
-      "Design beautiful, modern websites faster with a utility-first CSS framework.",
+      "Estilização rápida e eficiente com foco em designs modernos e responsivos.",
     rating: 5,
     icon: Icons.tailwindcss,
   },
   {
-    name: "AWS",
+    name: "Git",
     description:
-      "Utilize Amazon Web Services to build and deploy scalable, reliable, and secure applications.",
-    rating: 3,
-    icon: Icons.amazonaws,
-  },
-  {
-    name: "Bootstrap",
-    description:
-      "Quickly create responsive and appealing web designs using a popular CSS framework.",
-    rating: 2,
-    icon: Icons.bootstrap,
-  },
-  {
-    name: "MySQL",
-    description:
-      "Manage and organize relational databases efficiently for data-driven applications.",
-    rating: 2,
-    icon: Icons.mysql,
-  },
-  {
-    name: "Netlify",
-    description:
-      "Manage and organize relational databases efficiently for data-driven applications.",
-    rating: 4,
-    icon: Icons.netlify,
+      "Controle de versão e colaboração em equipe seguindo as melhores práticas.",
+    rating: 5,
+    icon: Icons.git,
   },
 ];
 
@@ -162,4 +84,4 @@ export const skills = skillsUnsorted
   .slice()
   .sort((a, b) => b.rating - a.rating);
 
-export const featuredSkills = skills.slice(0, 6);
+export const featuredSkills = skills.slice(0, 8);
